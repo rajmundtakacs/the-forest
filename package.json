@@ -1,0 +1,9 @@
+{
+  "name": "the-forest",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 8081 --directory .",
+    "dev:open": "python3 -m http.server 8081 --directory ."
+  }
+}
